@@ -1,0 +1,9 @@
+name = "GS Role Based Arsenal";
+tooltip = "GSRA Mod";
+picture = "logo.paa";
+logo = "logo.paa";
+description = "GS Role Based Arsenal Mod";
+author = "GSRA Team";
+actionName = "";
+action = "";
+overview = "GS Role Based Arsenal Mod is built for anyone that is looking to have specific arsenal configurations based on unit class names.";
