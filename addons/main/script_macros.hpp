@@ -8,6 +8,7 @@ class CAT(GSRA_Module_DAU_,MEMBER): GSRA_Module_Base \
     scope = 2; \
     displayName = QUOTE(DAU - MEMBER); \
     icon = "z\GSRA\addons\modules\data\DAU_ca.paa"; \
+    category = "GSRA_DAU_Modules";\
     class Attributes: AttributesBase \
     { \
         class ModuleDescription: ModuleDescription {}; \
@@ -24,7 +25,8 @@ class CAT(GSRA_Module_Qual_,QUALIFICATION): GSRA_Module_Base\
 {\
     scope = 2;\
     displayName = QUOTE(QUAL - QUALIFICATION);\
-    icon = QUOTE(z\GSRA\addons\modules\data\quals\CAT(QUALIFICATION,_ca).paa);\
+    icon = "z\GSRA\addons\modules\data\qual_ca.paa";\
+    category = "GSRA_Qual_Modules";\
     class Attributes: AttributesBase\
     {\
         class ModuleDescription: ModuleDescription {};\
@@ -37,11 +39,12 @@ class CAT(GSRA_Module_Qual_,QUALIFICATION): GSRA_Module_Base\
 };
 
 #define MACRO_ARS_COMMON(COMMON) \
-class CAT(GSRA_Module_Common_,COMMON): GSRA_Module_Base\
+class CAT(GSRA_Module_COM_,COMMON): GSRA_Module_Base\
 {\
 	scope = 2;\
 	displayName = QUOTE(COM - COMMON);\
 	icon = "z\GSRA\addons\modules\data\arsenal_common_ca.paa";\
+    category = "GSRA_Common_Modules";\
 	class Attributes: AttributesBase\
 	{\
 		class ModuleDescription: ModuleDescription {};\
